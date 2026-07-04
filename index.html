@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dusk &amp; Dawn Beach Resort — Mandapam, Rameswaram | Luxury Beachfront Stay</title>
+<meta name="description" content="A private beachfront resort on the Gulf of Mannar — cottages, sea-view cabins, a lit lagoon pool and golden-hour shores between Pamban Bridge and Dhanushkodi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Resort","name":"Dusk and Dawn Beach Resort",
+"address":{"@type":"PostalAddress","streetAddress":"6/3/77 Beach Street, Maraikayar Pattinam","addressLocality":"Mandapam","addressRegion":"Tamil Nadu","postalCode":"623518","addressCountry":"IN"},
+"telephone":"+91 90873 88787",
+"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Private beach area"},{"@type":"LocationFeatureSpecification","name":"Outdoor pool"},{"@type":"LocationFeatureSpecification","name":"Restaurant"},{"@type":"LocationFeatureSpecification","name":"Free WiFi"}]}
+</script>
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loader__brand">Dusk <em>&amp;</em> Dawn</div>
+  <div class="loader__bar"><i id="loaderBar"></i></div>
+</div>
+
+<div class="glow" id="glow" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top">Dusk <em>&amp;</em> Dawn</a>
+  <nav class="nav__links" id="navLinks">
+    <a href="#rooms">Rooms</a>
+    <a href="#dining">Dining</a>
+    <a href="#experiences">Experiences</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn--gold nav__cta" href="#book">Book Now</a>
+  <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <video class="hero__video" autoplay muted loop playsinline id="heroVideo"></video>
+  <div class="hero__shade"></div>
+  <div class="hero__inner">
+    <p class="eyebrow rv">Mandapam · Rameswaram · Gulf of Mannar</p>
+    <h1 class="rv d1">Where every sunset<br><span>becomes a memory.</span></h1>
+    <p class="hero__sub rv d2">A private beachfront hideaway of cottages and sea-view cabins, on the golden coast between Pamban Bridge and Dhanushkodi.</p>
+    <div class="hero__cta rv d3">
+      <a href="#book" class="btn btn--gold">Book Your Escape</a>
+      <a href="#intro" class="btn btn--ghost">Explore Resort</a>
+    </div>
+  </div>
+  <a class="hero__scroll" href="#intro" aria-label="Scroll"><span></span></a>
+  <button class="soundbtn" id="soundBtn" aria-label="Turn sound on" title="Sound">
+    <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 9v6h4l6 5V4L8 9H4z" fill="currentColor" stroke="none"/><line x1="17" y1="8" x2="21" y2="16"/><line x1="21" y1="8" x2="17" y2="16"/></svg>
+  </button>
+</section>
+
+<!-- ================= BOOKING GLASS BAR ================= -->
+<div class="bookwrap" id="bookQuick">
+  <form class="bookbar glass" id="bookbar" autocomplete="off">
+    <div class="bookbar__field"><label for="checkin">Check-in</label><input type="date" id="checkin" required></div>
+    <div class="bookbar__field"><label for="checkout">Check-out</label><input type="date" id="checkout" required></div>
+    <div class="bookbar__field"><label for="guests">Guests</label>
+      <select id="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+    <div class="bookbar__field"><label for="roomtype">Room</label>
+      <select id="roomtype"><option>Any room</option><option>Sea-View Cabin</option><option>Duplex Cabin</option><option>Container Cottage</option><option>Garden Villa</option><option>Deluxe Suite</option></select></div>
+    <button type="submit" class="btn btn--gold bookbar__go">Check Availability</button>
+  </form>
+</div>
+
+<!-- ================= INTRO ================= -->
+<section class="intro section" id="intro">
+  <div class="intro__grid">
+    <div class="intro__media rv">
+      <div class="mask"><img src="assets/02_pool_bluehour_l.jpg" alt="The lagoon pool at blue hour, villas glowing behind"></div>
+      <div class="intro__media-small mask rv d2"><img src="assets/04_seaview_room_s.jpg" alt="Sea-view cabin interior"></div>
+    </div>
+    <div class="intro__copy">
+      <p class="eyebrow rv">The Resort</p>
+      <h2 class="rv d1">Slow mornings.<br>Golden evenings.<br>The sea in between.</h2>
+      <p class="rv d2">Dusk &amp; Dawn is a small beachfront resort on the quiet Mandapam coast — a scatter of cottages, cabins and villas set in lamp-lit gardens, with a private stretch of sand where the Gulf of Mannar arrives unhurried. Days here follow the light: sunrise walks on the shore, afternoons by the lagoon pool, dinners as the sky turns to amber.</p>
+      <div class="stats rv d3">
+        <div class="stat"><span class="stat__n" data-count="20">0</span><span class="stat__plus">+</span><span class="stat__l">Rooms &amp; cottages</span></div>
+        <div class="stat"><span class="stat__n" data-count="4.8" data-dec="1">0</span><span class="stat__l">Guest rating</span></div>
+        <div class="stat"><span class="stat__n" data-count="260">0</span><span class="stat__plus">+</span><span class="stat__l">Happy reviews</span></div>
+        <div class="stat"><span class="stat__n" data-count="2">0</span><span class="stat__l">Properties</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FILM ================= -->
+<section class="film" id="film">
+  <div class="film__bg"></div>
+  <div class="film__inner">
+    <p class="eyebrow rv">The Film</p>
+    <h2 class="rv d1">Fifty seconds over the resort.</h2>
+    <div class="film__frame glass rv d2">
+      <video controls preload="none" poster="assets/film_poster.jpg" playsinline>
+        <source src="assets/film.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ROOMS ================= -->
+<section class="rooms section" id="rooms">
+  <div class="section__head">
+    <p class="eyebrow rv">Stay</p>
+    <h2 class="rv d1">Rooms that end the day facing the water.</h2>
+    <p class="section__lede rv d2">Every stay is air-conditioned, with WiFi, smart TV, tea &amp; coffee — and the sea a short walk away.</p>
+  </div>
+  <div class="rooms__grid">
+    <article class="room glasscard rv">
+      <div class="room__media mask"><img src="assets/04_seaview_room_l.jpg" alt="Sea-View Cabin — king bed facing a full-height sea window" loading="lazy"></div>
+      <div class="room__body">
+        <div class="room__top"><h3>Sea-View Cabin</h3><p class="room__price">From ₹5,500<span>/night</span></p></div>
+        <p>Timber-warm walls, a king bed, and a full-height window where the Gulf does the decorating. Private sea-facing balcony.</p>
+        <ul class="room__amen"><li>King bed</li><li>Sea balcony</li><li>AC · WiFi</li></ul>
+        <button class="btn btn--line" data-room="Sea-View Cabin">Enquire</button>
+      </div>
+    </article>
+    <article class="room glasscard rv d1">
+      <div class="room__media mask"><img src="assets/16_duplex_cabin_night_l.jpg" alt="Duplex Cabin lit at night under palms" loading="lazy"></div>
+      <div class="room__body">
+        <div class="room__top"><h3>Duplex Cabin</h3><p class="room__price">From ₹4,800<span>/night</span></p></div>
+        <p>A two-storey cabin with its own stair, terrace sit-out and verandah — gardens on one side, sea breeze on the other.</p>
+        <ul class="room__amen"><li>Two levels</li><li>Terrace</li><li>Sleeps 3–4</li></ul>
+        <button class="btn btn--line" data-room="Duplex Cabin">Enquire</button>
+      </div>
+    </article>
+    <article class="room glasscard rv">
+      <div class="room__media mask"><img src="assets/09_container_cottage_day_l.jpg" alt="Container Cottage with red tiled roof" loading="lazy"></div>
+      <div class="room__body">
+        <div class="room__top"><h3>Container Cottage</h3><p class="room__price">From ₹3,900<span>/night</span></p></div>
+        <p>The resort's signature — converted container cottages under terracotta roofs, each with a hedge-lined path and porch.</p>
+        <ul class="room__amen"><li>Private porch</li><li>Garden path</li><li>Queen bed</li></ul>
+        <button class="btn btn--line" data-room="Container Cottage">Enquire</button>
+      </div>
+    </article>
+    <article class="room glasscard rv d1">
+      <div class="room__media mask"><img src="assets/10_villa_goldenhour_l.jpg" alt="Garden Villa at golden hour" loading="lazy"></div>
+      <div class="room__body">
+        <div class="room__top"><h3>Garden Villa</h3><p class="room__price">From ₹5,200<span>/night</span></p></div>
+        <p>Newer villa rooms around the pool lawn — wide picture windows, stone verandahs, and the evening light the resort is named for.</p>
+        <ul class="room__amen"><li>Pool lawn</li><li>Picture windows</li><li>Family friendly</li></ul>
+        <button class="btn btn--line" data-room="Garden Villa">Enquire</button>
+      </div>
+    </article>
+    <article class="room glasscard room--wide rv">
+      <div class="room__media mask"><img src="assets/03_deluxe_room_l.jpg" alt="Deluxe Suite with two queen beds and lounge" loading="lazy"></div>
+      <div class="room__body">
+        <div class="room__top"><h3>Deluxe Suite</h3><p class="room__price">From ₹6,500<span>/night</span></p></div>
+        <p>The largest of the rooms — twin queen beds, a lounge sofa and dressing table, finished in soft grey panelling with brass lamps. Made for families and long stays.</p>
+        <ul class="room__amen"><li>Two queen beds</li><li>Lounge seating</li><li>Sleeps 4</li></ul>
+        <button class="btn btn--line" data-room="Deluxe Suite">Enquire</button>
+      </div>
+    </article>
+  </div>
+  <p class="rooms__note rv">Direct bookings receive our best rate — confirmed on WhatsApp within the hour.</p>
+</section>
+
+<!-- ================= QUOTE ================= -->
+<section class="panel" style="--panel-img:url('assets/01_night_walkway_cabins_l.jpg')">
+  <blockquote class="rv"><p>“The lamps come on at dusk.<br>The sea takes over at dawn.”</p></blockquote>
+</section>
+
+<!-- ================= DINING ================= -->
+<section class="dining section" id="dining">
+  <div class="dining__grid">
+    <div class="dining__copy">
+      <p class="eyebrow rv">Dining</p>
+      <h2 class="rv d1">From the coast,<br>to the table.</h2>
+      <p class="rv d2">The kitchen keeps things honest: fresh coastal seafood, slow South Indian breakfasts, and Chinese favourites done properly — with vegetarian and halal options always on the menu. Ask the front desk for a candlelight dinner by the garden lamps; sunset does the rest.</p>
+      <ul class="dining__list rv d3">
+        <li><strong>Coastal seafood</strong> — caught nearby, spiced gently</li>
+        <li><strong>South Indian mornings</strong> — dosa, idli, filter coffee</li>
+        <li><strong>Candlelight dinners</strong> — arranged on request</li>
+      </ul>
+    </div>
+    <div class="dining__media mask rv d1"><img src="assets/07_restaurant_dusk_l.jpg" alt="The restaurant building at dusk" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCES ================= -->
+<section class="exp section" id="experiences">
+  <div class="section__head">
+    <p class="eyebrow rv">Experiences</p>
+    <h2 class="rv d1">Days shaped by the light.</h2>
+  </div>
+  <div class="exp__grid">
+    <article class="exp__card glasscard rv"><span>01</span><h3>Sunrise shore walks</h3><p>The sand is yours first — dawn over the Gulf of Mannar, steps from your door.</p></article>
+    <article class="exp__card glasscard rv d1"><span>02</span><h3>Bonfire evenings</h3><p>Lit on request under the palms, with the waves keeping time.</p></article>
+    <article class="exp__card glasscard rv d2"><span>03</span><h3>Dhanushkodi day trip</h3><p>The ghost town at land's end, where two seas meet — an hour along the water.</p></article>
+    <article class="exp__card glasscard rv"><span>04</span><h3>Ramanathaswamy darshan</h3><p>Early temple visits to the thousand-pillared corridors, arranged from reception.</p></article>
+    <article class="exp__card glasscard rv d1"><span>05</span><h3>Pamban Bridge crossing</h3><p>India's most dramatic sea bridge — the drive you will remember.</p></article>
+    <article class="exp__card glasscard rv d2"><span>06</span><h3>Pool afternoons</h3><p>A lit lagoon pool with a shallow kids' round, for the hours the sun is highest.</p></article>
+    <article class="exp__card glasscard rv"><span>07</span><h3>Photography spots</h3><p>Lamp-lit walkways, golden facades, and the sea — bring the good camera.</p></article>
+    <article class="exp__card glasscard rv d1"><span>08</span><h3>Family evenings</h3><p>Indoor games, lawns for the kids, and dinners that stretch long.</p></article>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="gallery section" id="gallery">
+  <div class="section__head">
+    <p class="eyebrow rv">Gallery</p>
+    <h2 class="rv d1">Dusk to dawn, in frames.</h2>
+  </div>
+  <div class="masonry" id="masonry">
+    <img src="assets/13_cottages_palms_v2_s.jpg" data-full="assets/13_cottages_palms_v2_l.jpg" alt="Cottages and young palms in daylight" loading="lazy" class="rv">
+    <img src="assets/14_cabin_entrance_night_s.jpg" data-full="assets/14_cabin_entrance_night_l.jpg" alt="Cabin entrance glowing at night" loading="lazy" class="rv d1">
+    <img src="assets/06_cottages_palms_day_s.jpg" data-full="assets/06_cottages_palms_day_l.jpg" alt="Garden path between cottages" loading="lazy" class="rv">
+    <img src="assets/12_reception_night_s.jpg" data-full="assets/12_reception_night_l.jpg" alt="Reception at night" loading="lazy" class="rv d2">
+    <img src="assets/08_lamplit_path_portrait_s.jpg" data-full="assets/08_lamplit_path_portrait_l.jpg" alt="Lamp-lined walkway at dusk" loading="lazy" class="rv d1">
+    <img src="assets/15_cottage_cabin_night_s.jpg" data-full="assets/15_cottage_cabin_night_l.jpg" alt="Cottage and cabin under night sky" loading="lazy" class="rv">
+    <img src="assets/11_room_render_s.jpg" data-full="assets/11_room_render_l.jpg" alt="Upcoming suite" loading="lazy" class="rv d2">
+    <img src="assets/05_cottages_garden_s.jpg" data-full="assets/05_cottages_garden_l.jpg" alt="Cottage lawns" loading="lazy" class="rv d1">
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="reviews section" id="reviews">
+  <div class="section__head">
+    <p class="eyebrow rv">Guests</p>
+    <h2 class="rv d1"><span class="reviews__score" data-count="4.8" data-dec="1">0</span> <span class="reviews__stars">★★★★★</span></h2>
+    <p class="section__lede rv d2">From 260+ reviews on Justdial &amp; Google</p>
+  </div>
+  <div class="reviews__row">
+    <blockquote class="review glasscard rv"><p>The private beach is neatly kept — mornings on the sand were the best part of our stay.</p><cite>Guest from Tamil Nadu</cite></blockquote>
+    <blockquote class="review glasscard rv d1"><p>Friendly staff, excellent breakfast, and food made to order. The rooms open right toward the sea.</p><cite>Family traveller</cite></blockquote>
+    <blockquote class="review glasscard rv d2"><p>Found the resort on its website — the room was lovely, close to the beach, and fairly priced.</p><cite>Pilgrimage visitor</cite></blockquote>
+  </div>
+</section>
+
+<!-- ================= ABOUT / TIMELINE ================= -->
+<section class="about section" id="about">
+  <div class="about__grid">
+    <div>
+      <p class="eyebrow rv">About</p>
+      <h2 class="rv d1">Built slowly,<br>like the coast itself.</h2>
+      <p class="rv d2">Dusk &amp; Dawn began with a simple conviction — that this quiet stretch of Mandapam shoreline deserved a place to stay as unhurried as its light. It has grown the way good places do: a few cottages at a time, gardens planted and waited on, a pool added where the lawns meet the palms.</p>
+    </div>
+    <ol class="timeline rv d2">
+      <li><span>The shore</span>A private stretch of Gulf of Mannar coast, minutes from Pamban Bridge.</li>
+      <li><span>The cottages</span>Container cabins and garden cottages under terracotta roofs, lamp-lit by night.</li>
+      <li><span>The pool &amp; villas</span>A lit lagoon pool ringed by newer villa rooms and young date palms.</li>
+      <li><span>What's next</span>New suites are taking shape — the coast, as ever, sets the pace.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= SUN TIMES ================= -->
+<section class="sun">
+  <div class="sun__inner glass rv">
+    <div class="sun__item"><span class="sun__l">Sunrise at the resort</span><span class="sun__v" id="sunrise">—</span></div>
+    <div class="sun__divider" aria-hidden="true"></div>
+    <div class="sun__item"><span class="sun__l">Sunset at the resort</span><span class="sun__v" id="sunset">—</span></div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq section" id="faq">
+  <div class="section__head">
+    <p class="eyebrow rv">Good to know</p>
+    <h2 class="rv d1">Questions, answered.</h2>
+  </div>
+  <div class="faq__list">
+    <details class="faq__item glasscard rv"><summary>What are the check-in and check-out times?</summary><p>Check-in from 12:00 pm and check-out by 11:00 am. Early check-in and late check-out are offered whenever rooms allow — just ask when you book direct.</p></details>
+    <details class="faq__item glasscard rv d1"><summary>How do I reach the resort?</summary><p>We're on Beach Street, Maraikayar Pattinam, Mandapam — 2.5 km from Mandapam Camp railway station and about 30 minutes before Rameswaram town, just off the Madurai–Rameswaram highway. Pickups from the station or Madurai Airport can be arranged.</p></details>
+    <details class="faq__item glasscard rv"><summary>Is the beach private?</summary><p>The resort opens onto its own maintained stretch of sand on the Gulf of Mannar — calm, shallow-shelving water that's ideal for sunrise walks.</p></details>
+    <details class="faq__item glasscard rv d1"><summary>Do you serve vegetarian and halal food?</summary><p>Yes — the restaurant serves South Indian, Chinese and coastal seafood, with vegetarian and halal options always available.</p></details>
+    <details class="faq__item glasscard rv"><summary>How do I get the best rate?</summary><p>Book direct. Send your dates on WhatsApp and the front desk confirms availability within the hour — no platform fees, and direct guests get first pick of early check-ins.</p></details>
+  </div>
+</section>
+
+<!-- ================= CONTACT / BOOK ================= -->
+<section class="book section" id="book">
+  <div class="book__grid">
+    <div class="book__info">
+      <p class="eyebrow rv">Reservations</p>
+      <h2 class="rv d1">Begin at the shore.</h2>
+      <p class="rv d2">Send your dates and the front desk will confirm within the hour. Prefer to talk? Call or WhatsApp any time.</p>
+      <address class="rv d2">
+        Dusk and Dawn Beach Resort<br>
+        6/3/77 Beach Street, Maraikayar Pattinam,<br>
+        Mandapam, Tamil Nadu 623518<br><br>
+        <a href="tel:+919087388787">+91 90873 88787</a>
+      </address>
+      <a class="btn btn--ghost rv d3" href="https://www.google.com/maps/search/?api=1&query=Dusk+and+Dawn+Beach+Resort+Mandapam" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+    <form class="bookform glass rv d1" id="bookform" autocomplete="off">
+      <div class="bookform__grid">
+        <div class="bookbar__field"><label for="b_name">Your name</label><input type="text" id="b_name" placeholder="Full name" required></div>
+        <div class="bookbar__field"><label for="b_room">Room</label>
+          <select id="b_room"><option>Any room</option><option>Sea-View Cabin</option><option>Duplex Cabin</option><option>Container Cottage</option><option>Garden Villa</option><option>Deluxe Suite</option></select></div>
+        <div class="bookbar__field"><label for="b_in">Check-in</label><input type="date" id="b_in" required></div>
+        <div class="bookbar__field"><label for="b_out">Check-out</label><input type="date" id="b_out" required></div>
+        <div class="bookbar__field bookform__full"><label for="b_guests">Guests</label>
+          <select id="b_guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+      </div>
+      <button type="submit" class="btn btn--gold bookform__submit">Send Enquiry on WhatsApp</button>
+      <p class="bookform__note">Direct bookings · Best rate promise</p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="news">
+  <div class="news__inner glass rv">
+    <div><h3>Offers, quietly.</h3><p>Leave your WhatsApp number — we send occasional direct-only rates. No noise.</p></div>
+    <form id="newsForm" class="news__form">
+      <input type="tel" id="newsPhone" placeholder="Your WhatsApp number" required>
+      <button class="btn btn--gold" type="submit">Notify Me</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer__cols">
+    <div>
+      <p class="footer__brand">Dusk <em>&amp;</em> Dawn</p>
+      <p class="footer__muted">Beach Resort, Mandapam ·<br>Hotel Dusk and Dawn, Rameswaram</p>
+    </div>
+    <div class="footer__links">
+      <a href="#rooms">Rooms</a><a href="#dining">Dining</a><a href="#experiences">Experiences</a>
+      <a href="#gallery">Gallery</a><a href="#about">About</a><a href="#book">Book</a>
+    </div>
+    <div class="footer__muted">
+      6/3/77 Beach Street, Maraikayar Pattinam,<br>Mandapam, Tamil Nadu 623518<br>
+      <a href="tel:+919087388787">+91 90873 88787</a><br>
+      <a href="https://instagram.com/duskndawnresort" target="_blank" rel="noopener">Instagram — @duskndawnresort</a>
+    </div>
+  </div>
+  <p class="footer__base">© <span id="year"></span> Dusk and Dawn Beach Resort · All rights reserved</p>
+</footer>
+
+<a class="wafloat" href="https://wa.me/919087388787?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20a%20stay%20at%20Dusk%20and%20Dawn%20Beach%20Resort." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.2Z"/></svg>
+</a>
+<button class="totop" id="toTop" aria-label="Back to top">↑</button>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox__close" id="lbClose" aria-label="Close">×</button>
+  <img id="lbImg" alt="">
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
